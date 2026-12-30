@@ -9,3 +9,4 @@ A 5–8 minute AI-assisted documentary exploring the Nile and the kings of ancie
 - Keep production decisions and progress visible to the initiative team.
 
 https://drive.google.com/drive/folders/1lfEg-2KfDuxAbe7m7wtXpvl62wNdjHLg?usp=drive_link
+https://drive.google.com/drive/folders/1T6hanB_rXPqCNk1AOVg1ZvhZsMfQ-KLZ
